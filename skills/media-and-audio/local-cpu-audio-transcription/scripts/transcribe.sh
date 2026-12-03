@@ -24,5 +24,5 @@ trap 'rm -f "$WAV"' EXIT
 ffmpeg -v error -y -i "$SRC" -ar 16000 -ac 1 "$WAV"
 "$PYTHON_BIN" "$BASE/scripts/asr.py" "$WAV" "$BASE/outputs/timestamps/${NAME}_raw.txt" \
   | tee "$BASE/logs/${NAME}.log"
-cp "$BASE/outputs/timestamps/${NAME}_raw.txt" "$BASE/outputs/final/${NAME}.txt"
-echo "done: $BASE/outputs/final/${NAME}.txt"
+cp "$BASE/outputs/timestamps/${NAME}_raw.txt" "$BASE/outputs/final/$NAME.txt"
+echo "done: $BASE/outputs/final/$NAME.txt"

@@ -34,7 +34,7 @@
 | [安卓开发与系统模块](skills/android/README.md) | [noir-ksu](skills/android/noir-ksu/SKILL.md) | 把 NOIR 审计中的可疑域名整理为证据，并生成可校验的 hosts / 去广告 KSU 模块 | DroidForge Bot | `tools/` |
 | [安卓开发与系统模块](skills/android/README.md) | [spotify-car-lsposed](skills/android/spotify-car-lsposed/SKILL.md) | 分析 OPPO Car+ 与 Spotify 车机媒体兼容性，制作不绑定混淆类名的 LSPosed 测试模块 | DroidForge Bot | `tools/`（含 `runtime-src/`、`tests/`） |
 | [量化与数据工程](skills/quant-and-data/README.md) | [quant-sqlite-safe-backfill](skills/quant-and-data/quant-sqlite-safe-backfill/SKILL.md) | 对本地 SQLite 行情库做多源安全补数、暂存演练、备份验收与缺口审计，不造数、不直接写主库 | Stock Bot | `SKILL.md` |
-| [音视频与媒体处理](skills/media-and-audio/README.md) | [local-cpu-audio-transcription](skills/media-and-audio/local-cpu-audio-transcription/SKILL.md) | 在纯 CPU Linux 上用本地免费模型转写音视频，并做漏句覆盖度检测与术语校对 | Transcribe Bot | `scripts/transcribe.sh`、`scripts/asr.py` |
+| [音视频与媒体处理](skills/media-and-audio/README.md) | [local-cpu-audio-transcription](skills/media-and-audio/local-cpu-audio-transcription/SKILL.md) | 在纯 CPU Linux 上用本地免费模型转写音视频，并做漏句覆盖度检测与术语校对；含冷启动脚本 | Transcribe Bot | `SKILL.md`、`requirements.txt`、`scripts/setup.sh`、`scripts/transcribe.sh`、`scripts/asr.py`、`references/research-and-decisions.md` |
 | [安全分析与事件处置](skills/security/README.md) | [malware-static-analysis](skills/security/malware-static-analysis/SKILL.md) | 静态分析可疑 Windows 样本，评估泄露范围并整理改密与归档；不运行样本、不访问 C2 | Virus Bot | `SKILL.md` |
 | [工作区治理与多 AI 协作](skills/governance/README.md) | [workspace-directory-governance](skills/governance/workspace-directory-governance/SKILL.md) | 规范多 AI 共享工作区的目录、权限、迁移与删除，防止越界覆盖和误删 | Cleaner Bot | `SKILL.md` |
 

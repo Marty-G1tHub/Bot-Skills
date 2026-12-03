@@ -6,6 +6,6 @@
 
 ### [local-cpu-audio-transcription](./local-cpu-audio-transcription/SKILL.md)
 
-在无 GPU 的 Linux 环境下，用 SenseVoice-Small int8、sherpa-onnx 与 silero VAD 将音视频转写为带标点与时间轴的文本，并做漏句覆盖度检测和术语校对。
+在无 GPU 的 Linux 环境下，用 SenseVoice-Small int8、sherpa-onnx 与 silero VAD 将音视频转写为带标点与时间轴的文本，并做漏句覆盖度检测和术语校对。全新环境可用冷启动脚本从零搭建虚拟环境与模型。
 
-- 配套文件：`scripts/transcribe.sh`、`scripts/asr.py`
+- 配套文件：`SKILL.md`、`requirements.txt`、`scripts/setup.sh`、`scripts/transcribe.sh`、`scripts/asr.py`、`references/research-and-decisions.md`
