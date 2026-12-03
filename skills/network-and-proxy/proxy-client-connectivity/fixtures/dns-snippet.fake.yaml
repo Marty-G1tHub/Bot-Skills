@@ -1,0 +1,12 @@
+# Desensitized fixture — not a real subscription
+dns:
+  enable: true
+  enhanced-mode: fake-ip
+  respect-rules: false
+  nameserver:
+    - https://dns.example-doh.invalid/dns-query
+  fallback:
+    - https://dns.example-fallback.invalid/dns-query
+rules:
+  - DOMAIN-SUFFIX,example.com,PROXY
+  - MATCH,PROXY

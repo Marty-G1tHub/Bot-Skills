@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "_comment": "可选。默认在内置公开清单上追加；加 --replace-builtin 则写了的通道整体替换。可以完全不写 ip_cidr。不要写代理服务器/VPS 地址、节点名、uuid、订阅链接。",
+  "rithmic": {
+    "domain": ["rprotocol.rithmic.com"]
+  },
+  "dxfeed": {
+    "domain": ["dxfeed-gateway.example-broker.com"]
+  }
+}
